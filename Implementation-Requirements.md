@@ -1,4 +1,3 @@
-## IMPLEMENTATION REQUIREMENTS
 
 * Obstacle avoidance using an ultrasonic sensor
 * Should be easily programmable using Arduino IDE
