@@ -1,1 +1,1 @@
-![](Self-Balancing-Robot-Project.png)
+![](https://github.com/Minor-Project-2021-22-AR/Team-01/blob/c79654ed9ff92d92864d5630dc5b23773c2cd5c9/Self-Balancing-Robot-Project.png)
