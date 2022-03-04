@@ -1,1 +1,1 @@
-**To create a two wheel self-balancing robot which can balance in all directions even with the weight irrespective of center of mass of the load which works on an efficient mechanism and has real time interfacing with the safety measures**
+**To create a two wheel self-balancing robot which can balance in all directions even with the weight irrespective of center of mass of the load which works on an efficient mechanism and has real time interfacing with safety measures**
