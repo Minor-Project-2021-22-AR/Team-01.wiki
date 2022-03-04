@@ -1,5 +1,5 @@
 ## Welcome to the Team-01 wiki!
-### Team 01
+### Team 01:
 
 | Name | USN |
 |----|----|
